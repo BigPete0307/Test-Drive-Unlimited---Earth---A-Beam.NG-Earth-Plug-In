@@ -4,8 +4,8 @@ All notable updates to **Test Drive Unlimited: Earth** are tracked here in rever
 
 ---
 
-## Car Update v1.4.2 — HQ & Real-Life Vehicle Pack (30 Additions)
-- **Real-World Additions:** Added `1963 Volkswagen Bug`, `Improved Lamborghini Gallardo`, and `1971–1974 Dodge Charger`.
+## Car Update v1.4.2 — HQ, Real-Life & Traffic Vehicle Pack (38 Additions)
+- **Real-World & Traffic Additions:** Added `1963 Volkswagen Bug`, `Improved Lamborghini Gallardo`, `1971–1974 Dodge Charger`, `2001–2006 Cadillac Escalade`, `Volvo V60 (II) v5.1`, `1980s VW Golf MK1`, `BMW X3 (F97) v1.4`, `VW Passat / Santana`, `2018 Bentley Bentayga`, and `Agent's Simplified Realistic Traffic (EU + JP)`.
 - **High-Quality BeamNG Repository Additions:** Added `2020 Hirochi CCF Rework`, `2022 Procyon Vela`, `2022 Procyon Centauri`, `1989–94 Procyon Avior`, `KLJP + KLJP Core`, `Ibishu Saga`, `ETK 800 Coupe & Ute`, `Bruckell Bastion Wagon`, `Ibishu BX Ute / Gavril Huntsman`, `Ibishu CrossSport`, `Ibishu Prodigy`, `1998 Gavril Barstow IV`, `European Ibishu Pessima`, `Bolide Expansion & 320-Turbo & V10 Evoluzione`, `1983 ETK I`, `1998 Grand Marshal Facelift`, `Cherrier FCV Wagon & Vivace SV`, `1986–87 Gavril H-Series`, `6x6 D-Series`, and `D15 Bandito`.
 - **GitHub Overhaul:** Fixed repository spelling (`Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In`), pinned 1-click installer & direct car pack downloads at the top of `README.md`, and overhauled the in-game interactive **Guide** to walk live through all 13 menus.
 
