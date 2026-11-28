@@ -4,6 +4,11 @@ All notable updates to **Test Drive Unlimited: Earth** are tracked here in rever
 
 ---
 
+## Car Update v1.4.2 — HQ & Real-Life Vehicle Pack (30 Additions)
+- **Real-World Additions:** Added `1963 Volkswagen Bug`, `Improved Lamborghini Gallardo`, and `1971–1974 Dodge Charger`.
+- **High-Quality BeamNG Repository Additions:** Added `2020 Hirochi CCF Rework`, `2022 Procyon Vela`, `2022 Procyon Centauri`, `1989–94 Procyon Avior`, `KLJP + KLJP Core`, `Ibishu Saga`, `ETK 800 Coupe & Ute`, `Bruckell Bastion Wagon`, `Ibishu BX Ute / Gavril Huntsman`, `Ibishu CrossSport`, `Ibishu Prodigy`, `1998 Gavril Barstow IV`, `European Ibishu Pessima`, `Bolide Expansion & 320-Turbo & V10 Evoluzione`, `1983 ETK I`, `1998 Grand Marshal Facelift`, `Cherrier FCV Wagon & Vivace SV`, `1986–87 Gavril H-Series`, `6x6 D-Series`, and `D15 Bandito`.
+- **GitHub Overhaul:** Fixed repository spelling (`Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In`), pinned 1-click installer & direct car pack downloads at the top of `README.md`, and overhauled the in-game interactive **Guide** to walk live through all 13 menus.
+
 ## v1.4.1 — "The Economy Update"
 ### Major Additions
 - **Rental Emporium (Unlocks at Level 30 under Garage):**
