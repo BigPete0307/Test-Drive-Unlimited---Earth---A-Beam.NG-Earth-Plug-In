@@ -1,5 +1,13 @@
 # Test Drive Unlimited: Earth (BeamNG.Earth Career Mod)
 
+> [!IMPORTANT]
+> **📌 PINNED 1-CLICK DOWNLOADS (START HERE)**
+> - **1-Click Mod + Installer (`TDU Earth 1.4.1 - The Economy Update.zip`):** [**Direct Download (.zip)**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/download/v1.4.1/TDU.Earth.1.4.1.-.The.Economy.Update.zip)
+> - **Workshop Branches Pack (`TDU-Branches-Pack.zip`):** [**Direct Download (.zip)**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/download/v1.4.1/TDU-Branches-Pack.zip)
+> - **Optional RealSpec Car Pack (149 Cars, 4 Parts):** [**Part 1**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/download/car-packs-v1.4.1/TDU2_RealSpec_CarPack_Part1of4.zip) · [**Part 2**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/download/car-packs-v1.4.1/TDU2_RealSpec_CarPack_Part2of4.zip) · [**Part 3**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/download/car-packs-v1.4.1/TDU2_RealSpec_CarPack_Part3of4.zip) · [**Part 4**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/download/car-packs-v1.4.1/TDU2_RealSpec_CarPack_Part4of4.zip)
+> - **105 Standalone Car Mods (`car-packs-v1.4.1`):** [**Browse All 105 Zips**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/tag/car-packs-v1.4.1)
+> - **NEW — 30 HQ & Real-Life Car Update (`car-update-v1.4.2`):** [**Browse All 30 New Car Zips**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/tag/car-update-v1.4.2)
+
 A **Test Drive Unlimited-inspired** career, progression, economy, and multiplayer plug-in for **BeamNG.Earth**. Progress through **C4–A1** vehicle classes, earn driving licences, battle **Solar Crown Championships** and **Pink Slip Rivals**, run global **Grand Tours** and deliveries across real-world Earth roads, collect garages and estates, and grow your own **Rental Emporium**.
 
 ---
