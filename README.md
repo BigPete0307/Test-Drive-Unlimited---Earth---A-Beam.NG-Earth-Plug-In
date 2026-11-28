@@ -14,19 +14,31 @@ A **Test Drive Unlimited-inspired** career, progression, economy, and multiplaye
 
 ## Screenshots
 
-| Waikīkī Golden Sunset (Oʻahu) | NM 4 Desert Ridge — C1 Licence | Kaʻaʻawa Coastline (Oʻahu) |
+### In-Game Gameplay
+| Waikīkī Golden Sunset (Oʻahu) | Nānākuli Sunset Delivery (Oʻahu) | Nānākuli Sunset Free Roam |
 | :---: | :---: | :---: |
-| ![Waikiki Sunset](screenshots/waikiki_sunset.jpg) | ![NM 4 Desert Ridge](screenshots/nm4_licence.jpg) | ![Kaaawa Coastline](screenshots/kaaawa_oahu.jpg) |
+| ![Waikiki Sunset](screenshots/waikiki_sunset.jpg) | ![Nanakuli Sunset EV](screenshots/nanakuli_sunset_ev.jpg) | ![Nanakuli Sunset Coupe](screenshots/nanakuli_sunset_coupe.jpg) |
+
+| Kamehameha Hwy — B3 Tourer (Oʻahu) | Kaʻaʻawa Coastline (Oʻahu) | NM 4 Desert Ridge — C1 Licence |
+| :---: | :---: | :---: |
+| ![Kaneohe Kamehameha Hwy](screenshots/kaneohe_b3_suv.jpg) | ![Kaaawa Coastline](screenshots/kaaawa_oahu.jpg) | ![NM 4 Desert Ridge](screenshots/nm4_licence.jpg) |
 
 | Aiea Class Cup Grand Finale | Likelike Highway (Kāneʻohe) | Dark Canyon Road (New Mexico) |
 | :---: | :---: | :---: |
 | ![Aiea Grand Finale](screenshots/aiea_cup.jpg) | ![Likelike Highway](screenshots/likelike_hwy.jpg) | ![Dark Canyon Race](screenshots/canyon_race.jpg) |
 
+### Career UI, Driving Academy & Venues
 <p align="center">
-  <img src="screenshots/garage.png" alt="TDU Earth My Garage & Hero Cars" width="760" />
+  <img src="screenshots/garage.png" alt="TDU Earth My Garage & Hero Cars UI" width="760" />
 </p>
 
----
+| Classic C4 Driving Licence (Solar Crown Academy) | Solar Crown Championships |
+| :---: | :---: |
+| ![Classic C4 Driving Licence](screenshots/licence_c4.jpg) | ![Solar Crown Championships](screenshots/venue_cups_solar.jpg) |
+
+| Dealership Showrooms | Rental Emporium — Top Tier Skyscraper |
+| :---: | :---: |
+| ![Dealership Showrooms](screenshots/venue_showroom.jpg) | ![Rental Emporium Skyscraper](screenshots/rental_tier_500.jpg) |
 
 ## Key Features
 - **Vehicle Classes (C4–A1) & Driving School:** Unlock higher performance classes by passing class licence tests and building driver XP.
