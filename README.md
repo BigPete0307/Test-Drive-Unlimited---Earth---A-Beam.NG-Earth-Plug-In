@@ -2,6 +2,7 @@
 
 > [!IMPORTANT]
 > **📌 PINNED 1-CLICK DOWNLOADS (START HERE)**
+> - **All Car Packs in 1 Click:** Extract the installer above and double-click **DOWNLOAD ALL CAR PACKS (1-CLICK).cmd** to automatically download & activate every car pack (RealSpec 1-4, 105 Repo Cars, 38 HQ/Real-Life/Traffic mods, and TDU-Branches-Pack.zip)!
 > - **1-Click Mod + Installer (`TDU Earth 1.4.1 - The Economy Update.zip`):** [**Direct Download (.zip)**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/download/v1.4.1/TDU.Earth.1.4.1.-.The.Economy.Update.zip)
 > - **Workshop Branches Pack (`TDU-Branches-Pack.zip`):** [**Direct Download (.zip)**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/download/v1.4.1/TDU-Branches-Pack.zip)
 > - **Optional RealSpec Car Pack (149 Cars, 4 Parts):** [**Part 1**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/download/car-packs-v1.4.1/TDU2_RealSpec_CarPack_Part1of4.zip) · [**Part 2**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/download/car-packs-v1.4.1/TDU2_RealSpec_CarPack_Part2of4.zip) · [**Part 3**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/download/car-packs-v1.4.1/TDU2_RealSpec_CarPack_Part3of4.zip) · [**Part 4**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/download/car-packs-v1.4.1/TDU2_RealSpec_CarPack_Part4of4.zip)
@@ -74,7 +75,7 @@ TDU Earth works with vanilla BeamNG.drive vehicles out of the box, **and** suppo
 
 1. **Prerequisites:** Install **BeamNG.drive (v0.40+)** and make sure **BeamNG.Earth** is installed and launching properly.
 2. **Download the Main Release:** Download **`TDU Earth 1.4.1 - The Economy Update.zip`** from [Latest Releases](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/latest) and extract the folder anywhere on your PC.
-3. **(Optional) Download Car Packs:** From [Releases](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases), download **`TDU-Branches-Pack.zip`**, all 4 **`TDU2_RealSpec_CarPack_Part1of4.zip` – `Part4of4.zip`** files, and/or any **`tdu_car_*.zip`** cars you want.
+3. **(Optional) 1-Click Download All Car Packs:** Double-click **DOWNLOAD ALL CAR PACKS (1-CLICK).cmd** inside the extracted folder to automatically pull and activate all optional car packs (or choose just the HQ/Real-Life Update or RealSpec Pack). Alternatively, manually download From [Releases](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases), download **`TDU-Branches-Pack.zip`**, all 4 **`TDU2_RealSpec_CarPack_Part1of4.zip` – `Part4of4.zip`** files, and/or any **`tdu_car_*.zip`** cars you want.
    - Drop those `.zip` files **directly (do NOT unzip them)** into your BeamNG mods folder:
      ```text
      %LOCALAPPDATA%\BeamNG\BeamNG.drive\current\mods\
