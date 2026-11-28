@@ -5,8 +5,8 @@ A **Test Drive Unlimited-inspired** career, progression, economy, and multiplaye
 ---
 
 ## Downloads
-- **Latest Mod Release (`TDU Earth 1.4.1 - The Economy Update.zip`):** [Download Latest Release](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/releases/latest)
-- **Optional Car Packs & All Releases (`car-packs-v1.4.1`):** [View All Releases](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/releases)
+- **Latest Mod Release (`TDU Earth 1.4.1 - The Economy Update.zip`):** [Download Latest Release](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/latest)
+- **Optional Car Packs & All Releases (`car-packs-v1.4.1`):** [View All Releases](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases)
 - **Full Changelog:** [CHANGELOG.md](./CHANGELOG.md)
 - **Car Credits & Original Mod Links:** [CAR_CREDITS.md](./CAR_CREDITS.md)
 
@@ -53,7 +53,7 @@ A **Test Drive Unlimited-inspired** career, progression, economy, and multiplaye
 ---
 
 ## Optional Car Packs & Supported Vehicles
-TDU Earth works with vanilla BeamNG.drive vehicles out of the box, **and** supports an expanded lineup of community & TDU2 vehicles on the [`car-packs-v1.4.1`](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/releases/tag/car-packs-v1.4.1) release:
+TDU Earth works with vanilla BeamNG.drive vehicles out of the box, **and** supports an expanded lineup of community & TDU2 vehicles on the [`car-packs-v1.4.1`](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/tag/car-packs-v1.4.1) release:
 
 1. **RealSpec Car Pack (`TDU2_RealSpec_CarPack_Part1of4.zip` – `Part4of4.zip`, 149 Cars):** Authentic Test Drive Unlimited 2-inspired real-brand lineup tuned to realistic specs, split into 4 standalone drop-in `.zip` mods (each under GitHub's 2 GiB file limit).
 2. **`TDU-Branches-Pack.zip`:** Adds Street, Off-Road, and Drag Workshop upgrade branches for pack vehicles (included on the `v1.4.1` release).
@@ -65,8 +65,8 @@ TDU Earth works with vanilla BeamNG.drive vehicles out of the box, **and** suppo
 ## Detailed Installation Instructions
 
 1. **Prerequisites:** Install **BeamNG.drive (v0.40+)** and make sure **BeamNG.Earth** is installed and launching properly.
-2. **Download the Main Release:** Download **`TDU Earth 1.4.1 - The Economy Update.zip`** from [Latest Releases](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/releases/latest) and extract the folder anywhere on your PC.
-3. **(Optional) Download Car Packs:** From [Releases](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/releases), download **`TDU-Branches-Pack.zip`**, all 4 **`TDU2_RealSpec_CarPack_Part1of4.zip` – `Part4of4.zip`** files, and/or any **`tdu_car_*.zip`** cars you want.
+2. **Download the Main Release:** Download **`TDU Earth 1.4.1 - The Economy Update.zip`** from [Latest Releases](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/latest) and extract the folder anywhere on your PC.
+3. **(Optional) Download Car Packs:** From [Releases](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases), download **`TDU-Branches-Pack.zip`**, all 4 **`TDU2_RealSpec_CarPack_Part1of4.zip` – `Part4of4.zip`** files, and/or any **`tdu_car_*.zip`** cars you want.
    - Drop those `.zip` files **directly (do NOT unzip them)** into your BeamNG mods folder:
      ```text
      %LOCALAPPDATA%\BeamNG\BeamNG.drive\current\mods\
@@ -99,4 +99,4 @@ TDU Earth works with vanilla BeamNG.drive vehicles out of the box, **and** suppo
 - **Verify Files:** Run **`CHECK EVERYTHING.cmd`** in the kit folder to check all installed scripts and car packs.
 - **Rollback:** Run **`ROLLBACK_PREVIOUS_TDU.cmd`** to restore your previous TDU version at any time.
 - **Diagnostics:** Run **`COLLECT_TDU_DIAGNOSTICS.cmd`** to bundle logs if you hit an issue.
-- **Leave Feedback or Bug Reports:** Post general comments, ideas, and screenshots in **[Discussions](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/discussions)**, or file bug reports in **[Issues](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/issues)**.
+- **Leave Feedback or Bug Reports:** Post general comments, ideas, and screenshots in **[Discussions](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/discussions)**, or file bug reports in **[Issues](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/issues)**.
