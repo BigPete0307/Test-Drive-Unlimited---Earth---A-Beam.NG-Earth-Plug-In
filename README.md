@@ -49,3 +49,14 @@ TDU Earth works with vanilla BeamNG.drive cars out of the box, **and** supports 
 - Run **`CHECK EVERYTHING.cmd`** in the kit folder to verify all installed files and car packs.
 - Run **`ROLLBACK_PREVIOUS_TDU.cmd`** to restore your previous TDU version at any time.
 - Run **`COLLECT_TDU_DIAGNOSTICS.cmd`** to generate a diagnostics bundle if you need support.
+
+## Screenshots
+
+| My Garage & Hero Cars | Time Trial Collections |
+| :---: | :---: |
+| ![My Garage](screenshots/garage.png) | ![Time Trial Collections](screenshots/time_trials.png) |
+
+<p align="center">
+  <img src="screenshots/vehicle_specs.jpg" alt="Vehicle Specs and License Plate Progression" width="360" />
+</p>
+
