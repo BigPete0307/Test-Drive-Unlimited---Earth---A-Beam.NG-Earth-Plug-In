@@ -1,6 +1,6 @@
 # Test Drive Unlimited: Earth (BeamNG.Earth Career Mod)
 
-A Test Drive Unlimited-inspired career, economy & multiplayer mod for **BeamNG.Earth**. Progress through **C4–A1** vehicle classes, race **championships** & **pink slip rivals**, complete global **Grand Tours** & deliveries, collect garages & estates, and build passive **Ventures**.
+A Test Drive Unlimited-inspired career, economy & multiplayer mod for **BeamNG.Earth**. Progress through **C4–A1** vehicle classes, race **championships** & **pink slip rivals**, complete global **Grand Tours** & deliveries, collect garages & estates, and explore the world!
 
 ## Downloads
 - **Latest Mod Release (`TDU Earth 1.4.1 - The Economy Update.zip`):** [Download from GitHub Releases](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/releases/latest)
