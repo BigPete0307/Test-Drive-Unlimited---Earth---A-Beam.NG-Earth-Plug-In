@@ -1,3 +1,17 @@
+## Screenshots
+
+| Dark Canyon Class Cup | Jemez Springs, NM |
+| :---: | :---: |
+| ![Dark Canyon Race](screenshots/canyon_race.jpg) | ![Jemez Springs](screenshots/jemez_springs.jpg) |
+
+| Cañones Mountain Pass | US 550 Free Roam |
+| :---: | :---: |
+| ![Canones Mountain Pass](screenshots/canones_pass.jpg) | ![US 550 Cruising](screenshots/us550_cruising.jpg) |
+
+<p align="center">
+  <img src="screenshots/garage.png" alt="My Garage & Hero Cars" width="760" />
+</p>
+
 # Test Drive Unlimited: Earth (BeamNG.Earth Career Mod)
 
 A **Test Drive Unlimited-inspired** career, progression, economy, and multiplayer plug-in for **BeamNG.Earth**. Progress through **C4–A1** vehicle classes, earn driving licences, battle **Solar Crown Championships** and **Pink Slip Rivals**, run global **Grand Tours** and deliveries across real-world Earth roads, collect garages and estates, and grow your own **Rental Emporium**.
