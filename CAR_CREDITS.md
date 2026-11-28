@@ -268,7 +268,7 @@ Full credit goes to the original BeamNG.drive mod creators and Automation builde
 | `volkswagen_golf_r_wolfsburg_edition_7_5` | Volkswagen | Golf R | Automation / TDU2 RealSpec |
 | `vw_bora_r32` | Volkswagen | Golf / Bora R32 (Mk4) | Automation / TDU2 RealSpec |
 
-## HQ & Real-Life Car Update (`car-update-v1.4.2` — 30 mods)
+## HQ, Real-Life & Traffic Car Update (`car-update-v1.4.2` — 38 mods)
 
 | Zip File | Mod / Vehicle | Brand(s) | Author | Original Source |
 |---|---|---|---|---|
@@ -302,3 +302,11 @@ Full credit goes to the original BeamNG.drive mod creators and Automation builde
 | `tdu_car_hq_charger71.zip` | 1971-1974 Dodge Charger | Dodge | BeamNG Forum Community | [Original Link](https://www.beamng.com/threads/71-74-dodge-charger.98877/) |
 | `tdu_car_hq_gallardo.zip` | Improved Lamborghini Gallardo | Lamborghini | jojos38 | [Original Link](https://github.com/jojos38/Lamborghini-Gallardo-Improved) |
 | `tdu_car_hq_vw_bug1963.zip` | 1963 Volkswagen Bug (Type 1) | Volkswagen | MrX13415 | [Original Link](https://github.com/MrX13415/beamng-bug-type1) |
+| `tdu_car_hq_escalade.zip` | 2001-2006 Cadillac Escalade | Cadillac | BeamNG Community | [Original Link](https://www.beamng.com/threads/2001-06-cadillac-escalade.91397/) |
+| `tdu_car_hq_volvo_v60.zip` | Volvo V60 (II) v5.1 | Volvo | BeamNG Community | [Original Link](https://www.beamng.com/threads/volvo-v60-ii-v5-1-upd-01-08-2026.104583/) |
+| `tdu_car_hq_vw_golf_mk1.zip` | 1980s Volkswagen Golf MK1 | Volkswagen | BeamNG Community | [Original Link](https://www.beamng.com/threads/volkswagen-golf-mk1-1980s.109650/) |
+| `tdu_car_hq_bmw_x3_f97.zip` | BMW X3 (F97) v1.4 | BMW | BeamNG Community | [Original Link](https://www.beamng.com/threads/bmw-x3-f97-v1-4.110790/) |
+| `tdu_car_hq_vw_passat.zip` | Volkswagen Santana / Passat | Volkswagen | BeamNG Community | [Original Link](https://www.beamng.com/threads/volkswagen-santana-passat.109209/) |
+| `tdu_car_hq_bentayga.zip` | 2018 Bentley Bentayga | Bentley | BeamNG Community | [Original Link](https://www.beamng.com/threads/2018-bentley-bentayga.95510/) |
+| `tdu_traffic_agents_eu.zip` | Agent's Simplified Realistic Traffic Mod (EU) | Traffic Pack | Agent_Y | [Original Link](https://www.beamng.com/threads/agents-simplified-realistic-traffic-mod-eu-jp.102034/) |
+| `tdu_traffic_agents_jp.zip` | Agent's Simplified Realistic Traffic Mod (JP) | Traffic Pack | Agent_Y | [Original Link](https://www.beamng.com/threads/agents-simplified-realistic-traffic-mod-eu-jp.102034/) |
