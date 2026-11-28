@@ -1,17 +1,3 @@
-## Screenshots
-
-| Dark Canyon Class Cup | Jemez Springs, NM |
-| :---: | :---: |
-| ![Dark Canyon Race](screenshots/canyon_race.jpg) | ![Jemez Springs](screenshots/jemez_springs.jpg) |
-
-| Cañones Mountain Pass | US 550 Free Roam |
-| :---: | :---: |
-| ![Canones Mountain Pass](screenshots/canones_pass.jpg) | ![US 550 Cruising](screenshots/us550_cruising.jpg) |
-
-<p align="center">
-  <img src="screenshots/garage.png" alt="My Garage & Hero Cars" width="760" />
-</p>
-
 # Test Drive Unlimited: Earth (BeamNG.Earth Career Mod)
 
 A **Test Drive Unlimited-inspired** career, progression, economy, and multiplayer plug-in for **BeamNG.Earth**. Progress through **C4–A1** vehicle classes, earn driving licences, battle **Solar Crown Championships** and **Pink Slip Rivals**, run global **Grand Tours** and deliveries across real-world Earth roads, collect garages and estates, and grow your own **Rental Emporium**.
@@ -19,10 +5,26 @@ A **Test Drive Unlimited-inspired** career, progression, economy, and multiplaye
 ---
 
 ## Downloads
-- **Latest Mod Release (`TDU Earth 1.4.1 - The Economy Update.zip`):** [Download from GitHub Releases](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/releases/latest)
-- **All Releases & Optional Car Packs:** [View All GitHub Releases](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/releases)
+- **Latest Mod Release (`TDU Earth 1.4.1 - The Economy Update.zip`):** [Download Latest Release](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/releases/latest)
+- **Optional Car Packs & All Releases (`car-packs-v1.4.1`):** [View All Releases](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/releases)
 - **Full Changelog:** [CHANGELOG.md](./CHANGELOG.md)
 - **Car Credits & Original Mod Links:** [CAR_CREDITS.md](./CAR_CREDITS.md)
+
+---
+
+## Screenshots
+
+| Waikīkī Golden Sunset (Oʻahu) | NM 4 Desert Ridge — C1 Licence | Kaʻaʻawa Coastline (Oʻahu) |
+| :---: | :---: | :---: |
+| ![Waikiki Sunset](screenshots/waikiki_sunset.jpg) | ![NM 4 Desert Ridge](screenshots/nm4_licence.jpg) | ![Kaaawa Coastline](screenshots/kaaawa_oahu.jpg) |
+
+| Aiea Class Cup Grand Finale | Likelike Highway (Kāneʻohe) | Dark Canyon Road (New Mexico) |
+| :---: | :---: | :---: |
+| ![Aiea Grand Finale](screenshots/aiea_cup.jpg) | ![Likelike Highway](screenshots/likelike_hwy.jpg) | ![Dark Canyon Race](screenshots/canyon_race.jpg) |
+
+<p align="center">
+  <img src="screenshots/garage.png" alt="TDU Earth My Garage & Hero Cars" width="760" />
+</p>
 
 ---
 
@@ -39,38 +41,50 @@ A **Test Drive Unlimited-inspired** career, progression, economy, and multiplaye
 ---
 
 ## Optional Car Packs & Supported Vehicles
-TDU Earth works with vanilla BeamNG.drive cars out of the box, **and** supports an expanded lineup of community & TDU2 vehicles available in the [GitHub Releases](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/releases):
+TDU Earth works with vanilla BeamNG.drive vehicles out of the box, **and** supports an expanded lineup of community & TDU2 vehicles on the [`car-packs-v1.4.1`](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/releases/tag/car-packs-v1.4.1) release:
 
-1. **`TDU2_RealSpec_CarPack.zip` (149 Cars):** Authentic Test Drive Unlimited 2-inspired real-brand lineup tuned to realistic specs.
-2. **`TDU-Branches-Pack.zip`:** Adds Street, Off-Road, and Drag Workshop upgrade branches for pack vehicles.
+1. **RealSpec Car Pack (`TDU2_RealSpec_CarPack_Part1of4.zip` – `Part4of4.zip`, 149 Cars):** Authentic Test Drive Unlimited 2-inspired real-brand lineup tuned to realistic specs, split into 4 standalone drop-in `.zip` mods (each under GitHub's 2 GiB file limit).
+2. **`TDU-Branches-Pack.zip`:** Adds Street, Off-Road, and Drag Workshop upgrade branches for pack vehicles (included on the `v1.4.1` release).
 3. **Standalone Community & BeamNG Repository Car Mods (105 Zips):** Individual real-world and custom vehicles (`tdu_car_*.zip`) that populate dealerships, used lots, and AI/client events.
-   - To install any optional car zip, drop it into `%LOCALAPPDATA%\BeamNG\BeamNG.drive\current\mods\` and run **Rescan vehicles** inside TDU Career Hub → Options (or Dealerships).
    - See **[CAR_CREDITS.md](./CAR_CREDITS.md)** for full author attribution and direct links to original BeamNG.com resources.
 
 ---
 
-## Quick Installation
-1. Make sure **BeamNG.drive (v0.40+)** and **BeamNG.Earth** are installed.
-2. Download **`TDU Earth 1.4.1 - The Economy Update.zip`** from [GitHub Releases](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/releases/latest) and extract it.
-3. *(Optional)* Download **`TDU2_RealSpec_CarPack.zip`**, **`TDU-Branches-Pack.zip`**, or any individual `tdu_car_*.zip` files from [GitHub Releases](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/releases) and place them in your BeamNG `current\mods\` folder.
-4. Close **BeamNG.drive** completely, then double-click **`Install Pete update.cmd`** inside the extracted folder.
-   - Your existing saves are backed up automatically and never overwritten.
-5. Launch Singleplayer via **`START TDU EARTH.cmd`** (which also starts the TDU Music Helper and ensures all local mods are active).
+## Detailed Installation Instructions
+
+1. **Prerequisites:** Install **BeamNG.drive (v0.40+)** and make sure **BeamNG.Earth** is installed and launching properly.
+2. **Download the Main Release:** Download **`TDU Earth 1.4.1 - The Economy Update.zip`** from [Latest Releases](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/releases/latest) and extract the folder anywhere on your PC.
+3. **(Optional) Download Car Packs:** From [Releases](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/releases), download **`TDU-Branches-Pack.zip`**, all 4 **`TDU2_RealSpec_CarPack_Part1of4.zip` – `Part4of4.zip`** files, and/or any **`tdu_car_*.zip`** cars you want.
+   - Drop those `.zip` files **directly (do NOT unzip them)** into your BeamNG mods folder:
+     ```text
+     %LOCALAPPDATA%\BeamNG\BeamNG.drive\current\mods\
+     ```
+4. **Close BeamNG.drive Completely** (and BeamMP if open).
+5. **Run the Installer:** Open the extracted `TDU Earth 1.4.1 - The Economy Update` folder and double-click **`Install Pete update.cmd`**.
+   - Existing career saves are backed up automatically and never overwritten.
+6. **(Optional) Verify Install:** Double-click **`CHECK EVERYTHING.cmd`** in the extracted kit folder to confirm all mod files and optional car packs are detected cleanly.
 
 ---
 
-## Need Help?
-- Run **`CHECK EVERYTHING.cmd`** in the kit folder to verify all installed files and car packs.
-- Run **`ROLLBACK_PREVIOUS_TDU.cmd`** to restore your previous TDU version at any time.
-- Run **`COLLECT_TDU_DIAGNOSTICS.cmd`** to generate a diagnostics bundle if you need support.
+## How to Activate & Play In-Game
 
-## Screenshots
+1. **Launch Singleplayer:** Double-click **`START TDU EARTH.cmd`** inside your kit folder (or shortcut). This automatically starts the TDU Music Helper, ensures local mods are activated in `db.json`, and launches BeamNG.drive. Load into the **BeamNG.Earth** map.
+2. **Check Mods Manager (If Needed):** Inside BeamNG.drive, open **Repository → Mods Manager** and confirm **`TDU-Earth-1.4`** (and any optional `TDU2_RealSpec_CarPack_Part*` / `TDU-Branches-Pack` / `tdu_car_*` mods) are **Active**.
+3. **Add the UI Apps (First Time Only):**
+   - Once loaded into **BeamNG.Earth**, press **`Esc`** → click **UI Apps** → **Edit** (pencil icon) → **Add App**.
+   - Search for **`TDU Career`** and click to place it on screen (top-left or wherever you like).
+   - *(Optional)* Search for **`TDU Music`** and place it on the right side for the floating track/volume widget.
+   - Click **Done** to save your UI layout.
+4. **Navigate & Open the Live In-Game Guide:**
+   - Use **`Slim`** (top-right toggle) while driving for the compact telemetry/mission bar, and switch to **`Full`** to open the Lobby, Garages, Dealerships, Grand Tours, Racing, Rental Emporium, and Career menus.
+   - Click **`Guide`** in the TDU header at any time for an interactive, menu-by-menu walkthrough that steps live through every screen.
+5. **Load Newly Added Car Packs:** Whenever you drop new optional car `.zip` files into `current\mods\`, open **TDU Career → Settings → Options** (or **Dealerships**) and click **`Rescan vehicles`**.
+6. **Playing on BeamMP:** Launch **BeamMP Launcher** and join a TDU Earth server (`C:\BeamMP-Server` / server-synced mods load automatically). Your career progression and garage stay saved locally in `%LOCALAPPDATA%\BeamNG\BeamNG.drive\current\settings\tdu_earth\`.
 
-| My Garage & Hero Cars | Time Trial Collections |
-| :---: | :---: |
-| ![My Garage](screenshots/garage.png) | ![Time Trial Collections](screenshots/time_trials.png) |
+---
 
-<p align="center">
-  <img src="screenshots/vehicle_specs.jpg" alt="Vehicle Specs and License Plate Progression" width="360" />
-</p>
-
+## Help, Rollback & Community Feedback
+- **Verify Files:** Run **`CHECK EVERYTHING.cmd`** in the kit folder to check all installed scripts and car packs.
+- **Rollback:** Run **`ROLLBACK_PREVIOUS_TDU.cmd`** to restore your previous TDU version at any time.
+- **Diagnostics:** Run **`COLLECT_TDU_DIAGNOSTICS.cmd`** to bundle logs if you hit an issue.
+- **Leave Feedback or Bug Reports:** Post general comments, ideas, and screenshots in **[Discussions](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/discussions)**, or file bug reports in **[Issues](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/issues)**.
