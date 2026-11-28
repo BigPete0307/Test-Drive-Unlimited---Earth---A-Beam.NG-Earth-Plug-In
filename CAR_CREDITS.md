@@ -1,6 +1,6 @@
 # TDU Earth — Car Credits & Supported Vehicle Packs
 
-All official TDU Earth releases and optional car pack downloads are hosted via [https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In](https://github.com/BigPete0307/Test-Drive-Unlimted---Earth---A-Beam.NG-Earth-Plug-In/releases).
+All official TDU Earth releases and optional car pack downloads are hosted via [https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases).
 
 Full credit goes to the original BeamNG.drive mod creators and Automation builders listed below.
 
