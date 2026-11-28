@@ -267,3 +267,38 @@ Full credit goes to the original BeamNG.drive mod creators and Automation builde
 | `volkswagen_golf_iii_vr6_2_8` | Volkswagen | Golf VR6 (Mk3) | Automation / TDU2 RealSpec |
 | `volkswagen_golf_r_wolfsburg_edition_7_5` | Volkswagen | Golf R | Automation / TDU2 RealSpec |
 | `vw_bora_r32` | Volkswagen | Golf / Bora R32 (Mk4) | Automation / TDU2 RealSpec |
+
+## HQ & Real-Life Car Update (`car-update-v1.4.2` — 30 mods)
+
+| Zip File | Mod / Vehicle | Brand(s) | Author | Original Source |
+|---|---|---|---|---|
+| `tdu_car_hq_13305.zip` | 1986-1987 Gavril H-Series | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/13305/) |
+| `tdu_car_hq_14523.zip` | Ibishu Plus | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/14523/) |
+| `tdu_car_hq_15323.zip` | 1989 Ibishu Pescoupe | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/15323/) |
+| `tdu_car_hq_20033.zip` | 1998 Gavril Grand Marshal Facelift | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/20033/) |
+| `tdu_car_hq_20208.zip` | Ibishu Saga | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/20208/) |
+| `tdu_car_hq_21026.zip` | Bolide Expansion Pack | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/21026/) |
+| `tdu_car_hq_21230.zip` | Cherrier Vivace SV Series (Cherrier Safety Non-sense) | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/21230/) |
+| `tdu_car_hq_21714.zip` | Ibishu Prodigy | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/21714/) |
+| `tdu_car_hq_21845.zip` | ETK 800 Coupe | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/21845/) |
+| `tdu_car_hq_22055.zip` | 6x6 D-Series | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/22055/) |
+| `tdu_car_hq_22093.zip` | KLJP Core Mod | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/22093/) |
+| `tdu_car_hq_22408.zip` | KLJP | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/22408/) |
+| `tdu_car_hq_23195.zip` | Cherrier FCV wagon | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/23195/) |
+| `tdu_car_hq_23237.zip` | ETK 800 Ute | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/23237/) |
+| `tdu_car_hq_24393.zip` | 2022 Procyon Centauri | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/24393/) |
+| `tdu_car_hq_25928.zip` | Bruckell Bastion Wagon | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/25928/) |
+| `tdu_car_hq_26755.zip` | Civetta Bolide V10 Evoluzione | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/26755/) |
+| `tdu_car_hq_28969.zip` | European Ibishu Pessima + Chinese GAF-Ibishu Vitesse | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/28969/) |
+| `tdu_car_hq_29318.zip` | 2020 Hirochi CCF | Hirochi | Theo Wilkinson | [Original Link](https://www.beamng.com/resources/29318/) |
+| `tdu_car_hq_29756.zip` | 2022 Procyon Vela | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/29756/) |
+| `tdu_car_hq_30134.zip` | Ibishu CrossSport | Ibishu | Nodes & Beams | [Original Link](https://www.beamng.com/resources/30134/) |
+| `tdu_car_hq_3212.zip` | D15 Bandito | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/3212/) |
+| `tdu_car_hq_33071.zip` | Ibishu BX Ute/Gavril Huntsman | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/33071/) |
+| `tdu_car_hq_33819.zip` | 1998 Gavril Barstow IV Demo | Gavril | LucasBE | [Original Link](https://www.beamng.com/resources/33819/) |
+| `tdu_car_hq_33871.zip` | 1989-94 Procyon Avior Demo | Procyon | Finn W | [Original Link](https://www.beamng.com/resources/33871/) |
+| `tdu_car_hq_35523.zip` | Bolide 320-Turbo | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/35523/) |
+| `tdu_car_hq_8710.zip` | 1983 ETK I (Prev Generation) | — | BeamNG Community | [Original Link](https://www.beamng.com/resources/8710/) |
+| `tdu_car_hq_charger71.zip` | 1971-1974 Dodge Charger | Dodge | BeamNG Forum Community | [Original Link](https://www.beamng.com/threads/71-74-dodge-charger.98877/) |
+| `tdu_car_hq_gallardo.zip` | Improved Lamborghini Gallardo | Lamborghini | jojos38 | [Original Link](https://github.com/jojos38/Lamborghini-Gallardo-Improved) |
+| `tdu_car_hq_vw_bug1963.zip` | 1963 Volkswagen Bug (Type 1) | Volkswagen | MrX13415 | [Original Link](https://github.com/MrX13415/beamng-bug-type1) |
