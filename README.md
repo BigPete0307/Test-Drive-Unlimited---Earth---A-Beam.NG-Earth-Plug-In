@@ -58,7 +58,7 @@ A **Test Drive Unlimited-inspired** career, progression, economy, and multiplaye
 ---
 
 ## Supported vehicles
-The Car Update adds 32 approved models and removes 187 whole models and 7 individual trims from the current lineup. The first load of each save exchanges owned retired cars for comparable base-game vehicles. Original vehicle sources and credits are in [CAR_CREDITS.md](./CAR_CREDITS.md).
+The Car Update adds 32 approved models and removes 187 whole models and 8 individual trims from the current lineup. The first load of each save exchanges owned retired cars for comparable base-game vehicles. Original vehicle sources and credits are in [CAR_CREDITS.md](./CAR_CREDITS.md).
 
 ---
 
