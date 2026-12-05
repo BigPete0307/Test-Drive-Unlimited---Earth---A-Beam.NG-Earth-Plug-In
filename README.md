@@ -1,20 +1,16 @@
 # Test Drive Unlimited: Earth (BeamNG.Earth Career Mod)
 
 > [!IMPORTANT]
-> **📌 PINNED 1-CLICK DOWNLOADS (START HERE)**
-> - **All Car Packs in 1 Click:** Extract the installer above and double-click **DOWNLOAD ALL CAR PACKS (1-CLICK).cmd** to automatically download & activate every car pack (RealSpec 1-4, 105 Repo Cars, 38 HQ/Real-Life/Traffic mods, and TDU-Branches-Pack.zip)!
-> - **1-Click Mod + Installer (`TDU Earth 1.4.1 - The Economy Update.zip`):** [**Direct Download (.zip)**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/download/v1.4.1/TDU.Earth.1.4.1.-.The.Economy.Update.zip)
-> - **Workshop Branches Pack (`TDU-Branches-Pack.zip`):** [**Direct Download (.zip)**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/download/v1.4.1/TDU-Branches-Pack.zip)
-> - **Optional RealSpec Car Pack (149 Cars, 4 Parts):** [**Part 1**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/download/car-packs-v1.4.1/TDU2_RealSpec_CarPack_Part1of4.zip) · [**Part 2**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/download/car-packs-v1.4.1/TDU2_RealSpec_CarPack_Part2of4.zip) · [**Part 3**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/download/car-packs-v1.4.1/TDU2_RealSpec_CarPack_Part3of4.zip) · [**Part 4**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/download/car-packs-v1.4.1/TDU2_RealSpec_CarPack_Part4of4.zip)
-> - **105 Standalone Car Mods (`car-packs-v1.4.1`):** [**Browse All 105 Zips**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/tag/car-packs-v1.4.1)
-> - **NEW — 38 HQ, Real-Life & Traffic Update (`car-update-v1.4.2`):** [**Browse All 38 New Zips**](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/tag/car-update-v1.4.2)
+> **TDU Earth 1.4.3 — The Car Update**
+> Close BeamNG and Earth, extract the ZIP, and double-click **INSTALL TDU EARTH.cmd**. The installer updates TDU, removes listed retired cars and trims, and downloads the approved replacements from their original release pages.
+> [Download the Car Update](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/latest) · [Car credits](./CAR_CREDITS.md)
 
 A **Test Drive Unlimited-inspired** career, progression, economy, and multiplayer plug-in for **BeamNG.Earth**. Progress through **C4–A1** vehicle classes, earn driving licences, battle **Solar Crown Championships** and **Pink Slip Rivals**, run global **Grand Tours** and deliveries across real-world Earth roads, collect garages and estates, and grow your own **Rental Emporium**.
 
 ---
 
 ## Downloads
-- **Latest Mod Release (`TDU Earth 1.4.1 - The Economy Update.zip`):** [Download Latest Release](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/latest)
+- **Latest Mod Release (`TDU Earth 1.4.3 - The Car Update.zip`):** [Download Latest Release](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/latest)
 - **Optional Car Packs & All Releases (`car-packs-v1.4.1`):** [View All Releases](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases)
 - **Full Changelog:** [CHANGELOG.md](./CHANGELOG.md)
 - **Car Credits & Original Mod Links:** [CAR_CREDITS.md](./CAR_CREDITS.md)
@@ -61,36 +57,24 @@ A **Test Drive Unlimited-inspired** career, progression, economy, and multiplaye
 
 ---
 
-## Optional Car Packs & Supported Vehicles
-TDU Earth works with vanilla BeamNG.drive vehicles out of the box, **and** supports an expanded lineup of community & TDU2 vehicles on the [`car-packs-v1.4.1`](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/tag/car-packs-v1.4.1) release:
-
-1. **RealSpec Car Pack (`TDU2_RealSpec_CarPack_Part1of4.zip` – `Part4of4.zip`, 149 Cars):** Authentic Test Drive Unlimited 2-inspired real-brand lineup tuned to realistic specs, split into 4 standalone drop-in `.zip` mods (each under GitHub's 2 GiB file limit).
-2. **`TDU-Branches-Pack.zip`:** Adds Street, Off-Road, and Drag Workshop upgrade branches for pack vehicles (included on the `v1.4.1` release).
-3. **Standalone Community & BeamNG Repository Car Mods (105 Zips):** Individual real-world and custom vehicles (`tdu_car_*.zip`) that populate dealerships, used lots, and AI/client events.
-   - See **[CAR_CREDITS.md](./CAR_CREDITS.md)** for full author attribution and direct links to original BeamNG.com resources.
+## Supported vehicles
+The Car Update adds 32 approved models and removes 187 whole models and 7 individual trims from the current lineup. The first load of each save exchanges owned retired cars for comparable base-game vehicles. Original vehicle sources and credits are in [CAR_CREDITS.md](./CAR_CREDITS.md).
 
 ---
 
 ## Detailed Installation Instructions
 
-1. **Prerequisites:** Install **BeamNG.drive (v0.40+)** and make sure **BeamNG.Earth** is installed and launching properly.
-2. **Download the Main Release:** Download **`TDU Earth 1.4.1 - The Economy Update.zip`** from [Latest Releases](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/latest) and extract the folder anywhere on your PC.
-3. **(Optional) 1-Click Download All Car Packs:** Double-click **DOWNLOAD ALL CAR PACKS (1-CLICK).cmd** inside the extracted folder to automatically pull and activate all optional car packs (or choose just the HQ/Real-Life Update or RealSpec Pack). Alternatively, manually download From [Releases](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases), download **`TDU-Branches-Pack.zip`**, all 4 **`TDU2_RealSpec_CarPack_Part1of4.zip` – `Part4of4.zip`** files, and/or any **`tdu_car_*.zip`** cars you want.
-   - Drop those `.zip` files **directly (do NOT unzip them)** into your BeamNG mods folder:
-     ```text
-     %LOCALAPPDATA%\BeamNG\BeamNG.drive\current\mods\
-     ```
-4. **Close BeamNG.drive Completely** (and BeamMP if open).
-5. **Run the Installer:** Open the extracted `TDU Earth 1.4.1 - The Economy Update` folder and double-click **`Install Pete update.cmd`**.
-   - Existing career saves are backed up automatically and never overwritten.
-6. **(Optional) Verify Install:** Double-click **`CHECK EVERYTHING.cmd`** in the extracted kit folder to confirm all mod files and optional car packs are detected cleanly.
+1. Install BeamNG.drive v0.40+ and make sure your BeamNG.Earth launcher works.
+2. Close BeamNG.drive, BeamMP, and the Earth launcher.
+3. Download and extract [the latest release](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/latest), then double-click **INSTALL TDU EARTH.cmd**. The installer prints the backup location and verifies the new files.
+4. Launch the game and open your career slot. The first load migrates any owned retired cars. **Garage test mode** is available under **Advanced** at the bottom of Settings and starts off on each reload.
 
 ---
 
 ## How to Activate & Play In-Game
 
 1. **Launch Singleplayer:** Double-click **`START TDU EARTH.cmd`** inside your kit folder (or shortcut). This automatically starts the TDU Music Helper, ensures local mods are activated in `db.json`, and launches BeamNG.drive. Load into the **BeamNG.Earth** map.
-2. **Check Mods Manager (If Needed):** Inside BeamNG.drive, open **Repository → Mods Manager** and confirm **`TDU-Earth-1.4`** (and any optional `TDU2_RealSpec_CarPack_Part*` / `TDU-Branches-Pack` / `tdu_car_*` mods) are **Active**.
+2. **Check Mods Manager (If Needed):** Inside BeamNG.drive, open **Repository → Mods Manager** and confirm **`TDU-Earth-1.4`** and the approved car packs are **Active**.
 3. **Add the UI Apps (First Time Only):**
    - Once loaded into **BeamNG.Earth**, press **`Esc`** → click **UI Apps** → **Edit** (pencil icon) → **Add App**.
    - Search for **`TDU Career`** and click to place it on screen (top-left or wherever you like).

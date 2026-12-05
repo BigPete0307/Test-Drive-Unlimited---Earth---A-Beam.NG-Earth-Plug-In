@@ -1,8 +1,54 @@
-# TDU Earth — Car Credits & Supported Vehicle Packs
+# TDU Earth car credits
 
-All official TDU Earth releases and optional car pack downloads are hosted via [https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases).
+The 1.4.3 installer retrieves these archives from the projects that released them. Each linked release credits the original authors, contributors, and reused assets.
 
-Full credit goes to the original BeamNG.drive mod creators and Automation builders listed below.
+## The Car Update
+
+| Vehicle or parts pack | Original project |
+|---|---|
+| Toyota 4Runner (5th gen) | [Release and author credits](https://www.beamng.com/threads/2019-toyota-4runner-5th-gen-update-30-12-hotfix.86301/) |
+| Volkswagen ID.3 | [Release and author credits](https://www.beamng.com/threads/volkswagen-id-3-2021-2024.112653/) |
+| Volkswagen Phaeton | [Release and author credits](https://www.beamng.com/threads/volkswagen-phaeton-%E2%80%94-revamp.112558/) |
+| Bugatti Chiron | [Release and author credits](https://www.beamng.com/threads/2016-2022-bugatti-chiron.88889/) |
+| Autobello Aria | [Release and author credits](https://www.beamng.com/resources/1972-autobello-aria.35232/) |
+| Ibishu Claria | [Release and author credits](https://www.beamng.com/resources/1976-ibishu-claria.23101/) |
+| Hirochi Mistral | [Release and author credits](https://www.beamng.com/resources/hirochi-mistral.23527/) |
+| Soliad Wakefield | [Release and author credits](https://www.beamng.com/resources/soliad-wakefield.37694/) |
+| Gavril Vertex NA2 | [Release and author credits](https://www.beamng.com/resources/gavril-vertex-na2.13061/) |
+| 1994 ETK K-Series | [Release and author credits](https://www.beamng.com/resources/1994-etk-k-series.20482/) |
+| Hirochi Tenor | [Release and author credits](https://www.beamng.com/resources/hirochi-tenor.40548/) |
+| BMW 3 Series E30 sedan and Touring | [Release and author credits](https://www.beamng.com/threads/bmw-e30-coupe-sedan-touring-cab-in-work-v10-dlc-update-26-10-2026.101779/) |
+| Volvo S60 (P3) | [Release and author credits](https://www.beamng.com/threads/2010-18-volvo-s60-p3.87617/page-30) |
+| Ibishu 300BX | [Release and author credits](https://www.beamng.com/resources/1980s-ibishu-300bx.19834/) |
+| Ibishu Mirena | [Release and author credits](https://www.beamng.com/resources/ibishu-mirena-2000-2010.31619/) |
+| Ibishu King Gym | [Release and author credits](https://www.beamng.com/resources/1982-ibishu-king-gym.39128/) |
+| ETK F-Series | [Release and author credits](https://www.beamng.com/resources/etk-f-series-04-12.37200/) |
+| Lotus Elise Mk3 | [Release and author credits](https://www.beamng.com/threads/lotus-elise-mk3.112491/) |
+| Toyota Land Cruiser 80 Series | [Release and author credits](https://www.beamng.com/threads/toyota-land-cruiser-j80.90696/) |
+| Genesis G90 (2020) | [Release and author credits](https://www.beamng.com/threads/2020-genesis-g90.90384/) |
+| Mercedes-Benz W114/W115 | [Release and author credits](https://www.beamng.com/threads/mercedes-benz-w114-w115-%E2%80%9Cstroke-eight%E2%80%9D-sedan-coup%C3%A9-limousine.112634/) |
+| Mercedes-Benz W114/W115 | [Release and author credits](https://www.beamng.com/threads/mercedes-benz-w114-w115-%E2%80%9Cstroke-eight%E2%80%9D-sedan-coup%C3%A9-limousine.112634/) |
+| RLS Ibishu Yoru | [Release and author credits](https://www.beamng.com/resources/rls-ibishu-yoru.35886/) |
+| Arima Monica ELDY / Celina EXiA | [Release and author credits](https://www.beamng.com/resources/92-98-arima-monica-eldy-arima-celina-exia.27947/) |
+| Brutto Grander and Brutto Myrmidon | [Release and author credits](https://www.beamng.com/resources/1986-2016-brutto-grander-myrmidon.23325/) |
+| FPS Trapez | [Release and author credits](https://www.beamng.com/resources/fps-trapez.21004/) |
+| Hirochi Talent | [Release and author credits](https://www.beamng.com/resources/92-99-hirochi-talent.31210/) |
+| Gavril Durham | [Release and author credits](https://www.beamng.com/resources/87-06-gavril-durham.24786/) |
+| Trackfab Apache | [Release and author credits](https://www.beamng.com/resources/trackfab-apache.23979/) |
+| Jason Scherer 2026 KOH Car | [Release and author credits](https://www.beamng.com/resources/jason-scherer-2026-koh-car.36435/) |
+| Carbonworks F4 | [Release and author credits](https://www.beamng.com/resources/carbonworks-f4.27561/) |
+| Red Bull Racing RB21 (2025) | [Release and author credits](https://www.beamng.com/threads/rb21-2025-formula-1-car-v1-0.112980/) |
+| Racetec Universal Racing Parts | [Release and author credits](https://www.beamng.com/resources/racetec-universal-racing-parts.27379/) |
+| Trackfab Modular Offroad Wheels | [Release and author credits](https://www.beamng.com/resources/trackfab-modular-offroad-wheels.11471/) |
+
+The Procyon Vela and AW Type 1 were already present in the legacy collection.
+
+- Procyon Vela by Finn Wilkinson, with gauges and screen work from Theo Wilkinson and DaddelZeit. [Original release](https://www.beamng.com/resources/2022-procyon-vela.29756/)
+- AW Type 1 by VertexStyle and MrX13415. [Original release](https://www.beamng.com/resources/aw-type-1.36664/)
+
+## Previous release credits
+
+These credits document earlier packs, including vehicles retired from 1.4.3.
 
 ## Standalone Community & Repository Mods (105 files)
 
