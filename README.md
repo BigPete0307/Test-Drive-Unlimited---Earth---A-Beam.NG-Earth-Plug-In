@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **TDU Earth 1.4.3 — The Car Update**
-> Close BeamNG and Earth, extract the ZIP, and double-click **INSTALL TDU EARTH.cmd**. The installer updates TDU, removes listed retired cars and trims, and downloads the approved replacements from their original release pages.
+> Close BeamNG and Earth, extract the ZIP, and double-click **INSTALL TDU EARTH.cmd**. The installer updates TDU, removes listed retired cars and trims, and downloads approved replacements from the [1.4.3 GitHub car pack](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/tag/car-packs-v1.4.3) and the separate original-source group.
 > [Download the Car Update](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/latest) · [Car credits](./CAR_CREDITS.md)
 
 A **Test Drive Unlimited-inspired** career, progression, economy, and multiplayer plug-in for **BeamNG.Earth**. Progress through **C4–A1** vehicle classes, earn driving licences, battle **Solar Crown Championships** and **Pink Slip Rivals**, run global **Grand Tours** and deliveries across real-world Earth roads, collect garages and estates, and grow your own **Rental Emporium**.
