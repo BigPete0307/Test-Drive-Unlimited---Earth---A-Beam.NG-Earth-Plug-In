@@ -1,7 +1,7 @@
 # Test Drive Unlimited: Earth (BeamNG.Earth Career Mod)
 
 > [!IMPORTANT]
-> **TDU Earth 1.4.5 — Mission Sorting**
+> **TDU Earth 1.4.4.1 — Mission Sorting**
 > Close BeamNG and Earth, extract the ZIP, and double-click **INSTALL TDU EARTH.cmd**. The installer updates TDU, removes listed retired cars and trims, and downloads approved replacements from the [1.4.3 GitHub car pack](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/tag/car-packs-v1.4.3) and the separate original-source group.
 > [Download the Car Update](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/latest) · [Car credits](./CAR_CREDITS.md)
 
@@ -10,7 +10,7 @@ A **Test Drive Unlimited-inspired** career, progression, economy, and multiplaye
 ---
 
 ## Downloads
-- **Latest Mod Release (`TDU Earth 1.4.5 - Mission Sorting.zip`):** [Download Latest Release](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/latest)
+- **Latest Mod Release (`TDU Earth 1.4.4.1 - Mission Sorting.zip`):** [Download Latest Release](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/latest)
 - **Optional Car Packs & All Releases (`car-packs-v1.4.1`):** [View All Releases](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases)
 - **Full Changelog:** [CHANGELOG.md](./CHANGELOG.md)
 - **Car Credits & Original Mod Links:** [CAR_CREDITS.md](./CAR_CREDITS.md)
