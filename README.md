@@ -1,17 +1,17 @@
 # Test Drive Unlimited: Earth (BeamNG.Earth Career Mod)
 
 > [!IMPORTANT]
-> **TDU Earth 1.4.4.1 — Mission Sorting**
-> Close BeamNG and Earth, extract the ZIP, and double-click **INSTALL TDU EARTH.cmd**. The installer updates TDU, removes listed retired cars and trims, and downloads approved replacements from the [1.4.3 GitHub car pack](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/tag/car-packs-v1.4.3) and the separate original-source group.
-> [Download the Car Update](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/latest) · [Car credits](./CAR_CREDITS.md)
+> **TDU Earth 1.4.6**
+> Close BeamNG and Earth, extract the full ZIP and run **INSTALL TDU EARTH.cmd**. Allow at least 100 GB free for staging and backups. For the runtime alone use **Update TDU only.cmd**.
+> [Download 1.4.6](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/tag/v1.4.6) · [Car credits](./CAR_CREDITS.md)
 
 A **Test Drive Unlimited-inspired** career, progression, economy, and multiplayer plug-in for **BeamNG.Earth**. Progress through **C4–A1** vehicle classes, earn driving licences, battle **Solar Crown Championships** and **Pink Slip Rivals**, run global **Grand Tours** and deliveries across real-world Earth roads, collect garages and estates, and grow your own **Rental Emporium**.
 
 ---
 
 ## Downloads
-- **Latest Mod Release (`TDU Earth 1.4.4.1 - Mission Sorting.zip`):** [Download Latest Release](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/latest)
-- **Optional Car Packs & All Releases (`car-packs-v1.4.1`):** [View All Releases](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases)
+- [Latest installer](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/latest)
+- [1.4.6 car downloads](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/tag/car-packs-v1.4.6) · [Previous releases](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/)
 - **Full Changelog:** [CHANGELOG.md](./CHANGELOG.md)
 - **Car Credits & Original Mod Links:** [CAR_CREDITS.md](./CAR_CREDITS.md)
 
@@ -58,7 +58,9 @@ A **Test Drive Unlimited-inspired** career, progression, economy, and multiplaye
 ---
 
 ## Supported vehicles
-The Car Update adds 32 approved models and removes 187 whole models and 8 individual trims from the current lineup. The first load of each save exchanges owned retired cars for comparable base-game vehicles. Original vehicle sources and credits are in [CAR_CREDITS.md](./CAR_CREDITS.md).
+The 1.4.6 installer updates the existing base collection. It retrieves 17 new car archives and separate original-source vehicles. See [vehicle credits](./CAR_CREDITS.md) for projects and contributors.
+
+To combine installed cars into one local mod, run **Combine installed cars.cmd** with the game closed. This optional step requires Python 3.10+ and about 60 GB extra. Keep the combined ZIP private. Run **Restore individual cars.cmd** before updating or removing cars.
 
 ---
 

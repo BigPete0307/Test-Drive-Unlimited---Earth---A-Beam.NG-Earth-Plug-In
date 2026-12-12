@@ -1,5 +1,166 @@
 # TDU Earth car credits
 
+## 1.4.6 sources
+
+Credits come from the linked projects and vehicle metadata. Consult each project for the full contributor list and terms. The 2026 Hyundai Palisade, S197 Mustang and Mercedes CLK55 are separate original-source downloads.
+
+| Vehicle | Listing or embedded credits | Project |
+|---|---|---|
+| '82-92 Camaro (third generation) | Project listing by porterrobinson | [Source](https://www.beamng.com/threads/82-92-camaro-third-generation-update-3.92138/page-23#post-1918301) |
+| 16-19 Ford Explorer | HellishArrow · Vehicle metadata lists HellishArrow :) | [Source](https://www.beamfinds.com/mod/921) |
+| 1930 Bentley Eight Litre | BBMods | [Source](https://www.beamfinds.com/mod/112) |
+| 1964 Chevrolet Impala SS | JPK Customs · Vehicle metadata lists Kenemation | [Source](https://www.beamfinds.com/mod/109) |
+| 1973–1978 Ford F-250 | DDC | [Source](https://www.beamfinds.com/mod/713) |
+| 1981-1992 Volkswagen Scirocco | Vehicle metadata lists Schumacher, crashmaster, Darren9, thomatoes50, Miura, Firepower, S-Z-Q-X & more | [Source](https://www.beamng.com/threads/1981-1992-volkswagen-scirocco-remaster-update-19-06-2025.99527/) |
+| 1991-1995 Toyota MR2 SW20 | Ryl | [Source](https://www.beamfinds.com/mod/328) |
+| 1992-1997 Ford Obs Truck pack | LP5DIDDY | [Source](https://www.beamfinds.com/mod/747) |
+| 1999-2000 Honda Civic | raiiiu | [Source](https://www.beamng.com/threads/1999-2000-honda-civic.88124/) |
+| 2002 Honda Odyssey | Spadie | [Source](https://www.beamfinds.com/mod/825) |
+| 2005 - 2009 Mustang GT | Project listing by Chandlore · Separate download | [Source](https://www.beamng.com/threads/2005-2009-mustang-gt.110543/#post-1951369) |
+| 2005 Chevrolet Impala | HellishArrow | [Source](https://www.beamfinds.com/mod/742) |
+| 2005-2011 Mercedes-Benz ML W164 | Vehicle metadata lists Kenemation x F4rza | [Source](https://www.beamng.com/threads/2005-2011-mercedes-benz-ml-w164.111884/) |
+| 2006 Dodge Charger | Flanje | [Source](https://www.beamfinds.com/mod/854) |
+| 2006-2023 Chevrolet Express | HellishArrow | [Source](https://www.beamfinds.com/mod/920) |
+| 2007-2011 Toyota Camry | Project listing by raiiiu | [Source](https://www.beamng.com/threads/2007-2011-toyota-camry-revamp.82750/) |
+| 2007-2014 Chevrolet Tahoe | HellishArrow | [Source](https://www.beamfinds.com/mod/670) |
+| 2010–2015 Ford Taurus Police Interceptor | HellishArrow | [Source](https://www.beamfinds.com/mod/922) |
+| 2011-2014 Dodge Charger (Police/Civ) | HellishArrow | [Source](https://www.beamfinds.com/mod/690) |
+| 2012 Toyota Hilux AN30 Double and Single Cab BeamNG Mod | BeamNGTuner · Vehicle metadata lists Nawee | [Source](https://www.beamfinds.com/mod/253) |
+| 2012-2023 Pagani Huayra | HellishArrow | [Source](https://www.beamfinds.com/mod/743) |
+| 2014-2023 Suzuki / Oshan Alivio | Vehicle metadata lists Cokras | [Source](https://www.beamng.com/threads/2014-2023-suzuki-oshan-alivio-cdm.113005/) |
+| 2015-2023 Dodge Challenger SRT Hellcat | Vehicle metadata lists Exorion/Phaien/Smod92 | [Source](https://www.beamng.com/threads/2015-2023-dodge-challenger-srt-hellcat-realistic-tweak-v2-released.90525/) |
+| 2015-2023 Dodge Charger | HellishArrow · Vehicle metadata lists Meowbah | [Source](https://www.beamfinds.com/mod/344) |
+| 2015–2017 Ford Expedition | HellishArrow | [Source](https://www.beamfinds.com/mod/669) |
+| 2016 - 2024 Audi R8 | Vehicle metadata lists raiiiu | [Source](https://www.beamng.com/threads/2016-2024-audi-r8.104086/) |
+| 2016 Nissan Sentra/Sylphy | Hardstown | [Source](https://www.beamfinds.com/mod/358) |
+| 2016–2017 Toyota Prius | Spadie | [Source](https://www.beamfinds.com/mod/794) |
+| 2017 Mazda CX 5 | Spadie | [Source](https://www.beamfinds.com/mod/321) |
+| 2017 Nissan Rogue | Spadie | [Source](https://www.beamfinds.com/mod/695) |
+| 2017 Nissan Titan Warrior (W/ Airbags) | Spadie | [Source](https://www.beamfinds.com/mod/730) |
+| 2018 Rolls Royce Wraith | HellishArrow | [Source](https://www.beamfinds.com/mod/744) |
+| 2018-2020 Ford F-150 | HellishArrow | [Source](https://www.beamfinds.com/mod/676) |
+| 2019–2023 Hyundai Santa Fe | Spadie | [Source](https://www.beamfinds.com/mod/820) |
+| 2020 Chevrolet Silverado 2500HD | HellishArrow | [Source](https://www.beamfinds.com/mod/342) |
+| 2020-2023 Hennessey Venom F5 | 229 · Vehicle metadata lists TwoTwoNine | [Source](https://www.beamfinds.com/mod/137) |
+| 2021 GMC Terrain (W/ Airbags) | Spadie | [Source](https://www.beamfinds.com/mod/673) |
+| 2021 Nissan Kicks W/ Airbags | Spadie | [Source](https://www.beamfinds.com/mod/677) |
+| 2021-2023 Chevrolet Tahoe/Suburban | HellishArrow | [Source](https://www.beamfinds.com/mod/756) |
+| 2021-2025 Toyota Sienna | Spadie | [Source](https://www.beamfinds.com/mod/792) |
+| 2021-2026 Ford F150 Pack (CrewCab & Supercab) | DOMTF | [Source](https://www.beamfinds.com/mod/536) |
+| 2022 Lincoln Aviator W/ Airbags | Spadie | [Source](https://www.beamfinds.com/mod/678) |
+| 2022 Volkswagen Jetta A7 | Spadie | [Source](https://www.beamfinds.com/mod/821) |
+| 2022 Volkswagen Tiguan | Spadie | [Source](https://www.beamfinds.com/mod/609) |
+| 2022-2024 Lincoln Navigator | HellishArrow | [Source](https://www.beamfinds.com/mod/741) |
+| 2023 Cadillac Escalade ESV | Hellisharrow | [Source](https://www.beamfinds.com/mod/386) |
+| 2024 Honda Civic | Spadie | [Source](https://www.beamfinds.com/mod/616) |
+| 2024 Kia Niro (W/ Airbags) | Spadie | [Source](https://www.beamfinds.com/mod/818) |
+| 2024 Kia Sportage | Spadie | [Source](https://www.beamfinds.com/mod/370) |
+| 2024-2025 Toyota Land Cruiser | Spadie | [Source](https://www.beamfinds.com/mod/819) |
+| 2024–2025 Toyota Grand Highlander | Spadie | [Source](https://www.beamfinds.com/mod/826) |
+| 2025 Kia Carnival | Spadie | [Source](https://www.beamfinds.com/mod/323) |
+| 2025 Lamborghini Urus SE | xNME | [Source](https://www.beamfinds.com/mod/648) |
+| 2026 Hyundai Palisade | xNME · Separate download | [Source](https://www.beamfinds.com/mod/530) |
+| 24'Nissan 400Z | xNME | [Source](https://www.beamfinds.com/mod/650) |
+| 4th Gen Chevrolet Camaro | Ryl | [Source](https://www.beamfinds.com/mod/293) |
+| 68-71 Dodge Coronet | Vehicle metadata lists Stoat Muldoon | [Source](https://www.beamng.com/threads/update-for-the-68-71-dodge-coronet-v1-2.74832/page-9) |
+| Aston Martin Valhalla | S7471C (static) · Vehicle metadata lists S7471C | [Source](https://www.beamfinds.com/mod/803) |
+| Aston Martin Vantage (2018+) | S7471С (static) · Vehicle metadata lists S7471C | [Source](https://www.beamfinds.com/mod/438) |
+| Audi A4/S4 B8 and B8.5 | Diey | [Source](https://www.beamfinds.com/mod/887) |
+| AUDI A8/S8 (D5) - facelift & pre-facelift | andronisk | [Source](https://www.beamfinds.com/mod/238) |
+| Audi Q7 | Bubon 2012 · Vehicle metadata lists Menu, Black Moon, @m0dsbeamng | [Source](https://www.beamfinds.com/mod/383) |
+| Audi RS4 B5 | MESTARI | [Source](https://www.beamfinds.com/mod/463) |
+| Audi RS5 I (8T) | Vehicle metadata lists Midnight Mods (menu) | [Source](https://www.beamfinds.com/mod/460) |
+| Audi RS6 C7 | Cooling · Vehicle metadata lists Kenemation | [Source](https://www.beamfinds.com/mod/876) |
+| Audi RS6 C8 | savior · Vehicle metadata lists NeoBeam | [Source](https://www.beamfinds.com/mod/271) |
+| Audi TT RS (8S) | BeamNGHighQuality · Vehicle metadata lists Insane Smash | [Source](https://www.beamfinds.com/mod/917) |
+| Bentley Flying Spur | BBMods · Vehicle metadata lists BBMods-Paid-V20 | [Source](https://www.beamfinds.com/mod/152) |
+| BMW 3-Series E90/E91 v1.1 0.40.x | Kyrex Mods | [Source](https://modscloud.net/beamng-drive/beamng-cars/bmw-3-series-e90-e91-v1-1-0-40-x/) |
+| BMW 5-Series [E39] - 5.0 M5 (M) | JzM1ckey · Vehicle metadata lists Kenemation | [Source](https://www.beamfinds.com/mod/897) |
+| BMW 7 Series F01/F02 | Dieyy · Vehicle metadata lists Diey | [Source](https://www.beamfinds.com/mod/942) |
+| BMW M2 G87 | Infnity Modding · Vehicle metadata lists Infinity, Lovehorizon | [Source](https://www.beamfinds.com/mod/656) |
+| BMW M3 E30 v1.0 | Authors: YouOps · Vehicle metadata lists YouOps | [Source](https://modscloud.net/beamng-drive/beamng-cars/bmw-m3-e30-v1-0/) |
+| BMW M3 E92 / E93 | Dieyy · Vehicle metadata lists diey | [Source](https://www.beamfinds.com/mod/598) |
+| BMW M4 G82/83 | XNME | [Source](https://www.beamfinds.com/mod/412) |
+| BMW M5 F90 | bubon2012 | [Source](https://www.beamfinds.com/mod/259) |
+| BMW X5 E53 | gugugagamods · Vehicle metadata lists BeamNG, gugugaga7 | [Source](https://www.beamfinds.com/mod/195) |
+| Bmw X5/X6 E70/E71 | gugugagamods · Vehicle metadata lists BeamNG, gugugaga7 | [Source](https://www.beamfinds.com/mod/446) |
+| BMW X6M F96 | Luxury Team | [Source](https://www.beamfinds.com/mod/619) |
+| BMW X7 (G07) | gugugagamods · Vehicle metadata lists BeamNG, gugugaga7 | [Source](https://www.beamfinds.com/mod/543) |
+| Bugatti Mistral | S7471C (static) · Vehicle metadata lists Kemation Mods | [Source](https://www.beamfinds.com/mod/523) |
+| BWR Ford Bronco Prerunner | Sammy Mods · Vehicle metadata lists Buck Wild Renders | [Source](https://www.beamfinds.com/mod/589) |
+| Cadillac CT5 Blackwing | Faded Then A Hoe · Vehicle metadata lists FADDED | [Source](https://www.beamfinds.com/mod/270) |
+| Chevrolet Camaro v1.0 0.40.x | Flanje | [Source](https://modscloud.net/beamng-drive/beamng-cars/chevrolet-camaro-v1-0-0-40-x/) |
+| Chevrolet Corvette C6 | Luxury Team · Vehicle metadata lists Flanje | [Source](https://www.beamfinds.com/mod/180) |
+| Chrysler/Dodge/Volkswagen/Lancia Town & Country/Grand Caravan/Routan/Voyager (Remaster) | Spadie | [Source](https://www.beamfinds.com/mod/610) |
+| Cupra Formentor | Aki · Vehicle metadata lists Aki & White Alcoa | [Source](https://www.beamfinds.com/mod/381) |
+| Daewoo Leganza (V100) 1997-2002 v1.0 0.40.x | Espero · Vehicle metadata lists 94bmw750i | [Source](https://modscloud.net/beamng-drive/beamng-cars/daewoo-leganza-v100-1997-2002-v1-0-0-40-x/) |
+| Dodge Challenger 1970-74 | drwned. · Vehicle metadata lists BeamNG,drwned.,EA | [Source](https://www.beamfinds.com/mod/90) |
+| Dodge Dart GT/GTS 1968 | Revv Customs · Vehicle metadata lists xerial | [Source](https://www.beamfinds.com/mod/612) |
+| Dodge Magnum | Project listing by blockeeeer | [Source](https://www.beamng.com/threads/dodge-magnum-v1-3released.89170/) |
+| DODGE MONACO 74 | Project listing by Maclaren | [Source](https://beamng.com/threads/dodge-monaco-74.107947/) |
+| Dodge Ram 3500 Flatbed v1.0 | Authors: Infinity, Lovehorizon · Vehicle metadata lists Infinity, Lovehorizon | [Source](https://modscloud.net/beamng-drive/beamng-cars/dodge-ram-3500-flatbed-v1-0/) |
+| Dodge Ram TRX V2 | imconfused101111 | [Source](https://www.beamfinds.com/mod/193) |
+| Ferrari 812 Competizione - Launch Spec | ortegaovl · Vehicle metadata lists euanhpz | [Source](https://www.beamfinds.com/mod/836) |
+| Ferrari Daytona SP3 | Savior | [Source](https://www.beamfinds.com/mod/583) |
+| Ford Expedition U717 2025 Present 0.40 | Vehicle metadata lists meow/oma 2026/02/08 | [Source](https://modscloud.net/beamng-drive/beamng-cars/ford-expedition-u717-2025-present-0-40/) |
+| Ford Fairlane 500 1966 V4.0 0.40 | Vehicle metadata lists DMX | [Source](https://modscloud.net/beamng-drive/beamng-cars/ford-fairlane-500-1966-v4-0-0-40/) |
+| Ford GT - Stock 1 (US) | HellishArrow | [Source](https://www.beamfinds.com/mod/745) |
+| Ford RS200 Evolution 1986 v1.1 ReWork 0.40.x | Authors: Fordster, Revolution Racecraft · Vehicle metadata lists xerial | [Source](https://modscloud.net/beamng-drive/beamng-cars/ford-rs200-evolution-1986-v1-1-rework-0-40-x/) |
+| Ford Sierra Cosworth RS500 | Project listing by a plane guy (Cosworth update) | [Source](https://www.beamng.com/threads/bmw-e30-m3-v1-0.10889/page-12) |
+| Ford Transit (2000s) | BBMods · Vehicle metadata lists BBMods-Paid-v4 | [Source](https://www.beamfinds.com/mod/419) |
+| Honda Odyssey (RL6) | Spadie | [Source](https://www.beamfinds.com/mod/827) |
+| Honda Pilot | Spadie | [Source](https://www.beamfinds.com/mod/116) |
+| Honda Prelude - 2.3 SE (M) | OrlandoEdits | [Source](https://www.beamfinds.com/mod/719) |
+| Honda S2000 AP1-AP2 | HellishArrow · Vehicle metadata lists AutoCrafted | [Source](https://www.beamfinds.com/mod/601) |
+| Hyundai IONIQ 5N | ModRiders | [Source](https://www.beamfinds.com/mod/693) |
+| Hyundai Palisade (LX2) | Vehicle metadata lists Poppukorn | [Source](https://www.beamng.com/threads/free-hyundai-palisade-lx2.106467/) |
+| Hyundai Sonata 2014 v3.0 0.40.x | m7111 | [Source](https://modscloud.net/beamng-drive/beamng-cars/hyundai-sonata-2014-v3-0-0-40-x/) |
+| Jaguar XJ220 UPDATE V1.1 0.40.x | Kreativvv · Vehicle metadata lists Kreativvv & Cyborella | [Source](https://modscloud.net/beamng-drive/beamng-cars/jaguar-xj220-update-v1-1-0-40-x/) |
+| Jeep Gladiator | Infnity Modding · Vehicle metadata lists Infinity, Lovehorizon | [Source](https://www.beamfinds.com/mod/723) |
+| Kia K4 - [US] 1.6 AT GT-Line Turbo | KWSS · Vehicle metadata lists KWS | [Source](https://www.beamfinds.com/mod/804) |
+| Lamborghini Diablo | Luxury Team | [Source](https://www.beamfinds.com/mod/189) |
+| Lamborghini Gallardo | xNME | [Source](https://www.beamfinds.com/mod/107) |
+| Lamborghini Murcielago LP-670SV v1.0 0.40.x | Tonymodz · Vehicle metadata lists Tony Modz | [Source](https://modscloud.net/beamng-drive/beamng-cars/lamborghini-murcielago-lp-670sv-v1-0-0-40-x/) |
+| Lamborghini Revuelto v1.0 0.40.x | See project credits | [Source](https://modscloud.net/beamng-drive/beamng-cars/lamborghini-revuelto-v1-0-0-40-x/) |
+| Lexus ES350 | See project credits | [Source](https://www.beamfinds.com/mod/468) |
+| Lexus IS 350 / IS 500 | Luxury Team | [Source](https://www.beamfinds.com/mod/163) |
+| Lexus LFA | Revolution | [Source](https://www.beamfinds.com/mod/449) |
+| Mclaren 600LT | Redknee | [Source](https://www.beamfinds.com/mod/703) |
+| Mercedes SL R129 | Bagusik | [Source](https://www.beamfinds.com/mod/364) |
+| Mercedes-Benz CLK55 AMG | Project listing by asma the asma · Separate download | [Source](https://www.beamng.com/threads/mercedes-benz-clk55-amg-hotfix.112884/#post-1985849) |
+| Mercedes-Benz SLR McLaren V1.2.2 | Luxury Team | [Source](https://www.beamfinds.com/mod/455) |
+| Mercedes-Benz W109 | Vehicle metadata lists MYTHAKREEP | [Source](https://www.beamng.com/threads/no-longer-working-on-it-mercedes-benz-w109-rework.94490/) |
+| Mercedes-Benz W222 | Unlimited mods · Vehicle metadata lists Daimler | [Source](https://www.beamfinds.com/mod/620) |
+| Mercedes-Benz W223 (S-Class) Sedan & Pullman | BBMods · Vehicle metadata lists BBMods-Paid-v5 | [Source](https://www.beamfinds.com/mod/528) |
+| Nissan 370z | CreatorSimon | [Source](https://www.beamfinds.com/mod/192) |
+| Nissan 370z | Project listing by Raging Midget vs Gaming | [Source](https://www.beamng.com/threads/nissan-370z-hotfix.80709/page-9) |
+| Nissan Fairlady Z 300ZX - Nissan Fairlady Z 300ZX RWD | Luxury Team | [Source](https://www.beamfinds.com/mod/573) |
+| Nissan Pulsar | Luxury Team | [Source](https://www.beamfinds.com/mod/525) |
+| Nissan Silvia S14 | Luxury Team | [Source](https://www.beamfinds.com/mod/781) |
+| Nissan Silvia S14 BS v1.1 Update 0.40.x | BShots Update: fourfps · Vehicle metadata lists Feel | [Source](https://modscloud.net/beamng-drive/beamng-cars/nissan-silvia-s14-bs-v1-1-update-0-40-x/) |
+| Pagani Huayra | Vehicle metadata lists Gianpiero, AbdullahBemath27, jojos38 | [Source](https://www.beamng.com/threads/improved-pagani-huayra-v1-5.82359/page-16) |
+| Porsche 718 Cayman | Luxury Team | [Source](https://www.beamfinds.com/mod/339) |
+| Porsche 911 992.2 | xNME | [Source](https://www.beamfinds.com/mod/949) |
+| Porsche Carrera GT | 339 · Vehicle metadata lists TwoTwoNine | [Source](https://www.beamfinds.com/mod/66) |
+| Rivian R1S | Spadie | [Source](https://www.beamfinds.com/mod/472) |
+| Rolls Royce Cullinan | Luxury Team | [Source](https://www.beamfinds.com/mod/791) |
+| Subaru BRZ / Toyota GT86 / Scion FRS | Vehicle metadata lists Yannis186 | [Source](https://www.beamng.com/threads/subaru-brz-toyota-gt86-scion-frs-hotfix.66176/page-27) |
+| Suzuki Fronx/Toyota Urban Cruiser Taisor/Toyota Starlet Cross | Project listing by Poppukorn | [Source](https://www.beamng.com/threads/free-suzuki-fronx-toyota-urban-cruiser-taisor-toyota-starlet-cross.106627/) |
+| Toyota Corolla / Levin (E210) | Flanje | [Source](https://www.beamfinds.com/mod/930) |
+| Toyota Corolla Cross | Spadie | [Source](https://www.beamfinds.com/mod/471) |
+| Toyota Sienna (2011–17) | Project listing by Spadie | [Source](https://beamfinds.com/fr/mod/675) |
+| Toyota Supra A90 MKV | Vehicle metadata lists thestolbhunters | [Source](https://www.beamng.com/threads/toyota-supra-a90-mkv-re-release.100370/page-10) |
+| Toyota Tacoma 2022 | Project listing by Softshell | [Source](https://www.beamng.com/threads/toyota-tacoma-2022.86019/) |
+| Toyota/Lexus Altezza/IS300 | Luxury Team | [Source](https://www.beamfinds.com/mod/574) |
+| Volkswagen Golf MK4 - 3.2 R32 (M/AWD) | InsaneMods | [Source](https://www.beamfinds.com/mod/434) |
+| Volkswagen Golf Mk8.5 | Over'Rev Mods | [Source](https://www.beamfinds.com/mod/877) |
+| Volkswagen Passat (B3) v1.05 Fix 0.40.x | Tikoff Mods | [Source](https://modscloud.net/beamng-drive/beamng-cars/volkswagen-passat-b3-v1-05-fix-0-40-x/) |
+| Volkswagen Passat B8 | GUTUZ · Vehicle metadata lists Phaien | [Source](https://www.beamng.com/threads/volkswagen-passat-b8-gutuz-rework-based-on-phaiens-passat-b8.113041/#post-1988990) |
+| Volkswagen Passat B8 | muzow | [Source](https://www.beamfinds.com/mod/459) |
+| Volvo 240 | Vehicle metadata lists Volvo240, lazercar, CallMeEnrico, Ricky107 | [Source](https://www.beamng.com/threads/volvo-240.63254/) |
+
+## Earlier and historical credits
+
 The 1.4.3 installer retrieves the new vehicles from the GitHub car pack or from their original release projects. Each linked release credits the original authors, contributors, and reused assets.
 
 ## The Car Update

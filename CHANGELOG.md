@@ -4,6 +4,20 @@ All notable updates to **Test Drive Unlimited: Earth** are tracked here in rever
 
 ---
 
+## TDU Earth 1.4.6
+
+- Back to road looks for solid roads within 120 meters and checks nearby dry ground if there is no safe road. Recovery checks for obstacles and waits for the vehicle to settle.
+- Stage without preloading uses the course GPS stops immediately. Full preloading remains available. The time trial HUD switches to the active race at GO.
+- Dealership scans recover from broken vehicle filters. Browse by brand, see 60 cars per page and find new purchases under your Hero Cars.
+- The vehicle update adds 17 downloadable archives and keeps original-source downloads separate. Prices use 2025 US dollars, with estimates where factory data is unavailable.
+- Select an eligible owned police car or a loaner. Escape missions can end in arrest. Timed deliveries start counting down on acceptance.
+- A7 progression, cockpit seating, auction rotation and used inventory have been updated.
+- An optional local car combiner and reversible uninstaller are included.
+
+## TDU Earth 1.4.5 — The Boundless update
+
+Route preloading, road-aligned staging tents, countdowns, world map routes and finish results were added. [Release details](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/tag/v1.4.5)
+
 ## Rental Emporium Update — Showroom Clearance & Garage Sorting
 - **Rented cars sort to the bottom of the garage** automatically (under every sort option).
 - **New Rental perk: Showroom Clearance & Fleet Turnover (5 levels)** lowers the miles you must drive each owned car before buying another: 25 -> 20 -> 15 -> 10 -> 5 -> 0 mi (Lv 5 removes the gate).
