@@ -1,3 +1,18 @@
+# TDU Earth 1.4.8 Changelog
+
+### Time Trial & Race Checkpoint Navigation Overhaul
+- **1:1 Locked BeamNG.Earth GPS Routing:** Earth's GPS route now always starts at your exact active checkpoint (`currentCp`) and queues consecutive upcoming gates in order (up to Earth's 11-waypoint limit) ending at the finish — preventing off-route reroutes from bypassing intermediate checkpoints.
+- **Self-Healing GPS Watchdog & Auto-Catch-Up:** Continuously checks that Earth's active GPS target matches your current TDU gate. If Earth's 40 m waypoint check pops a gate right as you flash past on a divided highway, TDU auto-credits it instead of stalling; if you genuinely miss a turn or clear GPS, Earth's blue arrows automatically reroute back to your active checkpoint.
+- **Earth-Matched Gate Capture & Rebase-Safe Anchors:** Widened world-routed highway/time-trial gates to **42 m** (**45 m** in tunnels), off-road gates to **22 m**, and local race gates to **24 m**, with high-speed segment sweep and geographic fallback so fast driving or queued road tiles never eat a gate. Tightened road-snap from **55 m** down to **18 m** (with 38 m grade tolerance) so gates stop jumping onto the opposite carriageway, and preserved immutable geodetic anchors across floating-origin rebases.
+- **Quick-Start Road Polyline Hydration:** Quick-Start time trials now hydrate real road polylines from BeamNG.Earth's live `gpsRoute()` for fallback ground arrows, turn chevrons, and HUD route outlines.
+- **Live HUD Distance, Missed-Gate Alerts & Long-Range Beacons:** Added live distance to the current gate in the HUD (`Gate 2/4 · 1.4 km · 14:22`), immediate off-route warnings if you drive away from a missed gate, rebase-proof geodetic compass bearings, 450 m checkpoint columns with 3 km sky-beacons (pulsing amber if missed), and a checkpoint chime on each cleared gate.
+
+### Breakable Environment Physics & Performance Hotfix
+- **Realistic 9.0 m / 90 kg Breakaway Streetlamps & Lanterns (`pole.pc`):** Added a dedicated breakaway light-pole JBeam tier with realistic top-weighted moment of inertia, `1000 N` slip-base shear, and aerodynamic whip-damping (`dragCoef: 90`) for streetlights, lanterns, pedestrian lamps, traffic signals, and rail crossings — stopping poles from snapping backward like a mousetrap or pancaking compact car roofs. Heavy wood/concrete utility poles remain on the heavier `medium` tier.
+- **Zero-Lag Fire Hydrant & Prop Impacts:** Pre-warmed all prop debris pools (`water_geyser`, `water_spray`, `glass_shard`, `metal_debris`, `wood_plank`) early and eliminated all on-impact `createObject('TSStatic')` allocations. Rebuilt `water_geyser.dae` from 400 tris (56 KB) to 116 tris (17 KB), removed expensive clearcoat & shadow-casting from translucent `tdu_water_spray`, and throttled `setScale()` updates (0.03 ms impact burst, 0.009 ms/frame geyser animation).
+
+---
+
 # TDU Earth — Running Changelog
 
 All notable updates to **Test Drive Unlimited: Earth** are tracked here in reverse chronological order.
