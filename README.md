@@ -1,9 +1,9 @@
 # Test Drive Unlimited: Earth (BeamNG.Earth Career Mod)
 
 > [!IMPORTANT]
-> **TDU Earth 1.4.6**
-> Close BeamNG and Earth, extract the full ZIP and run **INSTALL TDU EARTH.cmd**. Allow at least 100 GB free for staging and backups. For the runtime alone use **Update TDU only.cmd**.
-> [Download 1.4.6](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/tag/v1.4.6) · [Car credits](./CAR_CREDITS.md)
+> **TDU Earth 1.4.7**
+> Close BeamNG and Earth, extract the full ZIP and run **Update TDU only.cmd** (if you already have the 1.4.6 cars) or **INSTALL TDU EARTH.cmd** for the full career + car setup.
+> [Download 1.4.7](https://github.com/BigPete0307/Test-Drive-Unlimited---Earth---A-Beam.NG-Earth-Plug-In/releases/tag/v1.4.7) · [Car credits](./CAR_CREDITS.md)
 
 A **Test Drive Unlimited-inspired** career, progression, economy, and multiplayer plug-in for **BeamNG.Earth**. Progress through **C4–A1** vehicle classes, earn driving licences, battle **Solar Crown Championships** and **Pink Slip Rivals**, run global **Grand Tours** and deliveries across real-world Earth roads, collect garages and estates, and grow your own **Rental Emporium**.
 
@@ -50,7 +50,7 @@ A **Test Drive Unlimited-inspired** career, progression, economy, and multiplaye
 - **Championships, Pink Slip Rivals & AI Racing Ladder:** Compete across asphalt, off-road, and classic series, challenge 15 class bosses 1v1 for their custom cars, or climb the 8-tier AI Racing Ladder.
 - **Global Grand Tours & Deliveries:** Multi-leg city, landmark, and themed package/freight tours across North America, Hawaii (including a 26-stop O‘ahu loop with the Ka‘ena Point off-road trail), and beyond.
 - **Dealerships, Used Market & Concours Auctions:** Browse new showrooms, rotating used lots, and expandable multi-lot restoration auctions.
-- **Garages, Estates & Customization:** Store cars across worldwide properties, apply **Street / Off-Road / Drag** tuning branches, body parts, custom paints, bash bars, and view detailed **engine specs** (layout, displacement, and aspiration) for every car.
+- **Garages, Estates & Customization:** Store cars across worldwide properties, build across 5-tier **Street / Overland / Grand Tour** Workshop lines (with live chassis, gearing, RPM & Overland visual kits), 24 **Bash Bar Foundry** front/rear bars, body parts, and custom paints, and view detailed **engine specs** (layout, displacement, and aspiration) for every car.
 - **Rental Emporium (Level 30+):** Buy your own rental business, expand lot-by-lot up to 1,000 slots across 14 evolving venue tiers (from a dirt corner lot to an oceanfront skyscraper), upgrade 5 departments, and unlock an automated Fleet Manager at 100 lots.
 - **F.R.I.M., Milestone Plates & TDU Music:** Free-ride instant money combos, automatic mileage-tiered license plates, and a windowless YouTube Music / browser media bridge.
 - **BeamMP Multiplayer Ready:** Race, cruise, and run deliveries together in BeamMP while keeping your career save local to your PC (with automatic traffic & fuel defaults tailored for MP).

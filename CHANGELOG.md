@@ -4,6 +4,16 @@ All notable updates to **Test Drive Unlimited: Earth** are tracked here in rever
 
 ---
 
+## TDU Earth 1.4.7
+
+- **Workshop Build Studio (Three 5-Tier Lines):** Rebuilt the Workshop around **Street**, **Overland**, and **Grand Tour** (migrating old Drag builds automatically), with five tiers each, a live comparison stat card, career payout perks, and a **100-mile (`160 km`)** capstone progression (`8 / 24 / 56 / 100 / 160 km` total, `5 / 15 / 30 / 50 km` on-line).
+- **Real Live Physics Upgrades Across Every Tier:** Live tire tread grip (`+2%` to `+16%`, halved when real tire parts are fitted), anti-roll bar tuning (stiffer on Street/Grand Tour, softer sway-bar disconnects on Overland), automatic open-to-LSD differential upgrades, full thermal brake kits (torque, rotor heat capacity, venting & holding spring), lighter flywheels and lower engine friction, active multi-zone cooling, **taller final-drive gearing (`+2%` to `+28%`) with electronic speed governor unlock**, and **bulletproof RPM limiter increases (`+3%` to `+22%`)** with stretched high-RPM powerbands, matched transmission shift points, and over-rev/over-torque/thermal protection.
+- **Overland Visual Kits & Per-Car Toggle:** Overland stages fit scaled roof racks, light pods, spare tires, mud flaps, and rock sliders directly onto any vehicle — with a one-click **Hide / Show visual kit** button per car right in the Build Studio (keeping all physics and perks active).
+- **Automatic AWD Fallback:** Manual **Drivetrain Conversions** always take priority; if none is fitted, Overland T4–T5 and Grand Tour T5 automatically engage AWD where the car's layout allows.
+- **Bash Bar Foundry (15 Front + 9 Rear Bars):** Three full lines (**Vanguard**, **Hunter**, **Breaker**) with lower-bumper rear mounting, weightless structural armor, ramming/demolition payouts, and high-contrast theme-adaptive UI across all light and dark themes.
+- **Native-Smooth Breakable Environment:** Rebuilt breakable trees on native JBeam physics (`tdu_tree_prop` pool with no dense-forest phasing and heavy trunk inertia) plus destructible power poles, traffic lights, fences, bus shelters, and fire hydrants with water geysers.
+- **Coastal Recovery, Texture Audit & Faster Workshop UX:** Fixed coastal **Back to road** water-plane detection on BeamNG.Earth, preloaded stock donor material banks to eliminate missing textures on modded cars (e.g., BMW E92 M3), moved Buy/Install buttons above the fold across Build Studio, Bash Bar Foundry, and Paint Shop, and added the **"Live on your car right now"** hardware readout.
+
 ## TDU Earth 1.4.6
 
 - Back to road looks for solid roads within 120 meters and checks nearby dry ground if there is no safe road. Recovery checks for obstacles and waits for the vehicle to settle.
