@@ -55,3 +55,12 @@
 - Added terrain-driven off-road stage design (`offroad_survey.lua`, `offroad_designer.lua`, `offroad_guide.lua`) that surveys loaded terrain, water, buildings, roads, trails, and trees before plotting a sweeping, fixed off-road stage with named checkpoints on natural landmarks (summits, crossings, corner exits, jump landings).
 - Unified off-road guidance into one voice: disables conflicting road GPS during designed stages, aligns ground arrows and corner chevron boards to the stage line, and adds rally pace notes (corner severity, crests, jumps, road crossings, and off-line recovery).
 - Planned per-point stage speeds are now shared with off-road duel and AI race rivals for realistic cornering pace.
+
+### Hotfix 1.4.9.1
+- **Direct Launch Fix (`Start-TDU-Earth.ps1`):** Fixed `-level levels/beamng_earth/main.level.json` so `START TDU EARTH.cmd` once again launches straight into BeamNG.Earth without stopping at the main menu.
+- **Destruction Physics & Audio Polish:**
+  - Mature tall palms (`> 12.5 m`) now use heavy trunk physics instead of medium, so big palms feel appropriately sturdy while young/mid palms still snap cleanly.
+  - Rebalanced breakaway utility/light poles (lower center of mass, lighter top shaft, cleaner breakaway root shear, and realistic gravity topple pace) so electricity poles and streetlights tip away naturally instead of slamming straight down onto your roof.
+  - Added 3D metallic impact/shear audio on fire hydrant hits and a live 3D rushing-water sound (`SFXEmitter`) on bursting hydrant geysers.
+- **Direct Buy During Test Drive:** Added a **Buy car ($price)** button right inside the active Test Drive banner so you can purchase the car you are previewing immediately without hunting for it again in the dealership.
+- **Class Licence Minimap Checkpoints & Anti-Jump Fix:** Enabled BeamNG.Earth minimap checkpoint routes and finish arches for all class licence exams (including A7) so checkpoints stay visible on the minimap even with 3D road arrows disabled, and tightened sequential route-index weighting so circular/looping courses stop jumping between checkpoints.
